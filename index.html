@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lantern Fractions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>Lantern Fractions</h1>
+    <p>See, compare, and add fractions with bars and circles.</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <div class="fraction-control">
+        <h2>Fraction A</h2>
+        <label>Numerator <input type="number" id="numA" min="0" max="12" value="1"></label>
+        <label>Denominator <input type="number" id="denA" min="1" max="12" value="4"></label>
+        <div class="visuals">
+          <div class="bar" id="barA"></div>
+          <canvas id="circleA" width="140" height="140"></canvas>
+        </div>
+        <div class="value" id="valA">1/4</div>
+      </div>
+
+      <div class="fraction-control">
+        <h2>Fraction B</h2>
+        <label>Numerator <input type="number" id="numB" min="0" max="12" value="1"></label>
+        <label>Denominator <input type="number" id="denB" min="1" max="12" value="2"></label>
+        <div class="visuals">
+          <div class="bar" id="barB"></div>
+          <canvas id="circleB" width="140" height="140"></canvas>
+        </div>
+        <div class="value" id="valB">1/2</div>
+      </div>
+    </section>
+
+    <section class="compare">
+      <h2>Compare</h2>
+      <div id="compareResult" class="result">A is smaller than B</div>
+      <div class="sum">
+        <h3>Sum (common denominator)</h3>
+        <div id="sumVisual" class="bar sum-bar"></div>
+        <div id="sumValue" class="value">3/4</div>
+      </div>
+    </section>
+
+    <section class="quiz">
+      <h2>Quiz</h2>
+      <p>What fraction is shown?</p>
+      <canvas id="quizCanvas" width="180" height="180"></canvas>
+      <div class="choices" id="choices"></div>
+      <div id="quizFeedback" class="feedback"></div>
+      <button id="nextQuiz">Next</button>
+      <div class="score">Score: <span id="score">0</span> / <span id="attempts">0</span></div>
+    </section>
+  </main>
+
+  <footer>
+    <button id="reset">Reset all</button>
+    <p>Everything stays in this browser.</p>
+  </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
